@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <form action="#" method="post">
+    <fieldset>
+      <legend>Student Details</legend>
+
+      <div>
+        <label for="fullname">Full Name:</label>
+        <input 
+          type="text" 
+          id="fullname" 
+          name="fullname" 
+          placeholder="Enter your full name" 
+          autocomplete="name" 
+          required 
+        />
+      </div>
+
+      <div>
+        <label for="password">Password:</label>
+        <input 
+          type="password" 
+          id="password" 
+          name="password" 
+          placeholder="Enter a strong password" 
+          autocomplete="new-password" 
+          minlength="8" 
+          required 
+        />
+      </div>
+
+      <div>
+        <label for="dob">Date of Birth:</label>
+        <input 
+          type="date" 
+          id="dob" 
+          name="dob" 
+          autocomplete="bday" 
+          required 
+        />
+      </div>
+
+      <div>
+        <label for="course">Primary Course:</label>
+        <select id="course" name="course" required>
+          <option value="" disabled selected>Select a course</option>
+          <option value="html">HTML</option>
+          <option value="css">CSS</option>
+          <option value="javascript">JavaScript</option>
+        </select>
+      </div>
+<div>
+<label for="message">Message</label>
+<textarea name="msg" id="message" rows="5" cols="40" placeholder="Write your message here..."></textarea>
+</div>
+
+      <div>
+        <input 
+          type="checkbox" 
+          id="terms" 
+          name="terms" 
+          value="agreed" 
+          required 
+        />
+        <label for="terms">I agree to the terms and conditions</label>
+      </div>
+
+      <div>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </div>
+    </fieldset>
+  </form>
+
+  <script src="./script.js"></script>
+</body>
+</html>
